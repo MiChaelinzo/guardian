@@ -13,12 +13,12 @@
         "@types/gulp": "^4",
         "@types/gulp-rename": "^2",
         "chai": "^4.3.5",
-        "mocha": "^9.2.0",
+        "mocha": "^12.0.3",
         "mocha-junit-reporter": "^2.0.2",
         "tree-kill": "^1.2.2"
     },
     "dependencies": {
-        "axios": "^0.31.1",
+        "axios": "^0.34.0",
         "dotenv": "^16.0.1",
         "gulp": "^4.0.2",
         "gulp-copy": "^4.0.1",
