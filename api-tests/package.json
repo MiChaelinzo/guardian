@@ -18,9 +18,9 @@
         "tree-kill": "^1.2.2"
     },
     "dependencies": {
-        "axios": "^0.34.0",
+        "axios": "^0.36.0",
         "dotenv": "^16.0.1",
-        "gulp": "^4.0.2",
+        "gulp": "^5.0.1",
         "gulp-copy": "^4.0.1",
         "gulp-rename": "^2.0.0",
         "gulp-sourcemaps": "^3.0.0",
