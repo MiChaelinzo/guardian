@@ -19,7 +19,7 @@
     "@nestjs/common": "^10.4.16",
     "@nestjs/core": "^9.4.1",
     "@nestjs/microservices": "^9.4.1",
-    "axios": "^1.15.2",
+    "axios": "^0.34.0",
     "base-x": "^4.0.0",
     "base64url": "^3.0.1",
     "base64url-universal": "^2.0.0",
